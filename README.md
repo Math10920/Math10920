@@ -56,7 +56,7 @@ Me chamo Matheus Barbosa, sou de São Paulo. Concluí minha graduação em Turis
     alt="GitHub Stats" 
     height="200" 
     style="padding-right: 10px;" 
-    src="https://github-readme-stats.vercel.app/api?username=Math10920&show_icons=true&theme=tokyonight&locale=pt-br" 
+    src="https://github-readme-stats.vercel.app/api?username=Math10920&show_icons=true&theme=tokyonight&locale=pt-br&custom_title=Estat%C3%ADsticas%20de%20Matheus" 
   />
 
   <img 
