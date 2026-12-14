@@ -2,7 +2,7 @@
 
 **`Estudante de ADS`**
 
-Me chamo Matheus Barbosa, sou de São Paulo. Concluí minha graduação em Turismo pela UNESP e atualmente estou cursando **Análise e Desenvolvimento de Sistemas** no SENAC. Tenho foco na construção de pipelines de dados, ingestão, transformação e modelagem analítica, conectando engenharia de dados a métricas de negócio.
+Me chamo Matheus Barbosa, nativo da cidade de São Paulo. Concluí minha graduação em Turismo pela UNESP e atualmente estou cursando **Análise e Desenvolvimento de Sistemas** no SENAC. Tenho foco na construção de pipelines de dados, ingestão, transformação e modelagem analítica, conectando engenharia de dados a métricas de negócio.
 
 <p align="left">
     <a href="https://github.com/Math10920?tab=repositories&sort=stargazers">
